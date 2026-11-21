@@ -9,6 +9,9 @@ and runs no inference. It draws two versions of the same data:
                                    accuracy is drawn as a labelled horizontal
                                    reference line instead.
 
+The y-axis starts just below the lowest accuracy (not at 0) so differences are
+easy to read. When chance level falls below the axis it is shown as a note.
+
 Usage (from the repo root):
     python scripts/plot_icl_results.py                                  # default results dir
     python scripts/plot_icl_results.py results/icl_qwen3.5-0.8b_test    # any results dir
@@ -16,6 +19,7 @@ Usage (from the repo root):
 
 import argparse
 import json
+import math
 from pathlib import Path
 
 import matplotlib
@@ -58,9 +62,21 @@ def _label_points(ax, ks, acc, indices, below=()):
                     ha="center", va="top" if under else "bottom", fontsize=9, color=INK)
 
 
-def _chance_line(ax, x_right):
-    ax.axhline(CHANCE, color=INK_2, linewidth=1, zorder=1)
-    ax.text(x_right, CHANCE + 1.2, f"chance ({CHANCE:.1f}%)", color=INK_2, fontsize=9, ha="right", va="bottom")
+def _y_limits(values):
+    """Tight y-range: a few points below the lowest value and above the highest, on multiples of 5."""
+    low = max(0, 5 * math.floor((min(values) - 3) / 5))
+    high = min(100, 5 * math.ceil((max(values) + 4) / 5))
+    return low, high
+
+
+def _chance_marker(ax, x_right, ybottom):
+    """Draw the chance level as a line if it is inside the y-range, otherwise as a corner note."""
+    if CHANCE >= ybottom:
+        ax.axhline(CHANCE, color=INK_2, linewidth=1, zorder=1)
+        ax.text(x_right, CHANCE + 1.2, f"chance ({CHANCE:.1f}%)", color=INK_2, fontsize=9, ha="right", va="bottom")
+    else:
+        ax.text(0.99, 0.02, f"chance = {CHANCE:.1f}% (below axis)", transform=ax.transAxes,
+                color=INK_2, fontsize=9, ha="right", va="bottom")
 
 
 def make_plots(out_dir, results, split, model_id):
@@ -70,7 +86,7 @@ def make_plots(out_dir, results, split, model_id):
     ks = [r["k"] for r in results]
     acc = [100 * r["accuracy"] for r in results]
     ylabel = f"{split.capitalize()} accuracy (%)"
-    ytop = min(100, max(acc) + 10)
+    ybottom, ytop = _y_limits(acc)
     title = f"{model_id}: BANKING77 accuracy vs. in-context examples ({split})"
     best = max(range(len(acc)), key=acc.__getitem__)
     paths = []
@@ -78,13 +94,13 @@ def make_plots(out_dir, results, split, model_id):
     # ---- Uniform (linear) x-axis -------------------------------------------
     fig, ax = plt.subplots(figsize=(8, 4.8), dpi=200, facecolor=SURFACE)
     _style_axes(ax, ylabel)
-    _chance_line(ax, ks[-1])
+    _chance_marker(ax, ks[-1], ybottom)
     _draw_series(ax, ks, acc)
     _label_points(ax, ks, acc, [0, best, len(acc) - 1], below={0})
     step = 100 if ks[-1] > 200 else 50
     ax.set_xticks(range(0, ks[-1] + 1, step))
     ax.set_xlim(-0.03 * ks[-1], ks[-1] * 1.04)
-    ax.set_ylim(0, ytop)
+    ax.set_ylim(ybottom, ytop)
     ax.set_xlabel("In-context examples (k), uniform scale", color=INK_2)
     ax.set_title(title, color=INK, fontsize=11, loc="left")
     fig.tight_layout()
@@ -99,12 +115,12 @@ def make_plots(out_dir, results, split, model_id):
     _style_axes(ax, ylabel)
     ax.set_xscale("log")
     xmin, xmax = kp[0] / 1.35, kp[-1] * 1.35
-    _chance_line(ax, kp[-1])
+    _chance_marker(ax, kp[-1], ybottom)
     if 0 in ks:
         zero = acc[ks.index(0)]
         ax.axhline(zero, color=INK_2, linewidth=1, linestyle=(0, (4, 3)), zorder=2)
-        ax.text(kp[-1], zero - 1.2, f"zero-shot, k = 0 ({zero:.1f}%)", color=INK_2, fontsize=9,
-                ha="right", va="top")
+        ax.text(kp[-1], zero + 0.4, f"zero-shot, k = 0 ({zero:.1f}%)", color=INK_2, fontsize=9,
+                ha="right", va="bottom")
     _draw_series(ax, kp, ap)
     best_p = max(range(len(ap)), key=ap.__getitem__)
     _label_points(ax, kp, ap, [0, best_p, len(ap) - 1])
@@ -112,7 +128,7 @@ def make_plots(out_dir, results, split, model_id):
     ax.xaxis.set_minor_locator(NullLocator())
     ax.set_xticklabels([str(k) for k in kp])
     ax.set_xlim(xmin, xmax)
-    ax.set_ylim(0, ytop)
+    ax.set_ylim(ybottom, ytop)
     ax.set_xlabel("In-context examples (k), log scale", color=INK_2)
     ax.set_title(title, color=INK, fontsize=11, loc="left")
     fig.tight_layout()
