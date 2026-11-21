@@ -1,5 +1,42 @@
+# Python environments
 .venv/
-.hf-cache/
+venv/
+env/
+
+# Secrets (e.g. HF_TOKEN, WANDB_API_KEY)
+.env
+.env.*
+
+# Python caches and tooling
 __pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Hugging Face cache and regenerable data (rebuild with download_data.py / clean_data.py)
+.hf-cache/
 data/banking77/
 data/banking77_final/
+
+# Model weights, checkpoints and training logs (results/ is tracked, so keep these out of it)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+checkpoints/
+wandb/
+logs/
+*.log
+
+# macOS (this folder is iCloud-synced, which also creates ._* files)
+.DS_Store
+._*
+
+# Editors / local tool settings
+.vscode/
+.idea/
+.claude/settings.local.json
