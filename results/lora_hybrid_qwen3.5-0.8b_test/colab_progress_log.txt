@@ -1,0 +1,156 @@
+12-07 01:11  (+0h00)  === session started on NVIDIA L4, seeds [42, 43, 44], 0 zips restored
+12-07 01:11  (+0h00)  Seed 42: 0/9 adapters trained, 0 evaluation results present
+12-07 01:11  (+0h00)  Seed 43: 0/9 adapters trained, 0 evaluation results present
+12-07 01:11  (+0h00)  Seed 44: 0/9 adapters trained, 0 evaluation results present
+12-07 01:11  (+0h00)  STOPPED   seed 42 is in EXPECT_DONE, but its adapters for N=[8, 16, 32, 64, 77, 154, 308, 616, 1232] are missing
+12-07 01:15  (+0h00)  === session started on NVIDIA L4, seeds [42, 43, 44], 17 zips restored
+12-07 01:15  (+0h00)  Seed 42: 9/9 adapters trained, 66 evaluation results present
+12-07 01:15  (+0h00)  Seed 43: 0/9 adapters trained, 0 evaluation results present
+12-07 01:15  (+0h00)  Seed 44: 0/9 adapters trained, 0 evaluation results present
+12-07 01:15  (+0h00)  started   training seed 43, N=8
+12-07 01:17  (+0h02)  finished  training seed 43, N=8
+12-07 01:17  (+0h02)  saved     seed43/banking77_lora_seed43_n0008.zip
+12-07 01:17  (+0h02)  started   training seed 43, N=16
+12-07 01:19  (+0h05)  finished  training seed 43, N=16
+12-07 01:19  (+0h05)  saved     seed43/banking77_lora_seed43_n0016.zip
+12-07 01:19  (+0h05)  started   training seed 43, N=32
+12-07 01:22  (+0h07)  finished  training seed 43, N=32
+12-07 01:22  (+0h07)  saved     seed43/banking77_lora_seed43_n0032.zip
+12-07 01:22  (+0h07)  started   training seed 43, N=64
+12-07 01:25  (+0h10)  finished  training seed 43, N=64
+12-07 01:25  (+0h10)  saved     seed43/banking77_lora_seed43_n0064.zip
+12-07 01:25  (+0h10)  started   training seed 43, N=77
+12-07 01:28  (+0h14)  finished  training seed 43, N=77
+12-07 01:28  (+0h14)  saved     seed43/banking77_lora_seed43_n0077.zip
+12-07 01:28  (+0h14)  started   training seed 43, N=154
+12-07 01:33  (+0h18)  finished  training seed 43, N=154
+12-07 01:33  (+0h18)  saved     seed43/banking77_lora_seed43_n0154.zip
+12-07 01:33  (+0h18)  started   training seed 43, N=308
+12-07 01:40  (+0h25)  finished  training seed 43, N=308
+12-07 01:40  (+0h25)  saved     seed43/banking77_lora_seed43_n0308.zip
+12-07 01:40  (+0h25)  started   training seed 43, N=616
+12-07 01:52  (+0h37)  finished  training seed 43, N=616
+12-07 01:52  (+0h37)  saved     seed43/banking77_lora_seed43_n0616.zip
+12-07 01:52  (+0h37)  started   training seed 43, N=1232
+12-07 02:14  (+0h59)  finished  training seed 43, N=1232
+12-07 02:14  (+0h59)  saved     seed43/banking77_lora_seed43_n1232.zip
+12-07 02:14  (+0h59)  started   training seed 44, N=8
+12-07 02:16  (+1h01)  finished  training seed 44, N=8
+12-07 02:16  (+1h01)  saved     seed44/banking77_lora_seed44_n0008.zip
+12-07 02:16  (+1h01)  started   training seed 44, N=16
+12-07 02:18  (+1h04)  finished  training seed 44, N=16
+12-07 02:18  (+1h04)  saved     seed44/banking77_lora_seed44_n0016.zip
+12-07 02:18  (+1h04)  started   training seed 44, N=32
+12-07 02:21  (+1h06)  finished  training seed 44, N=32
+12-07 02:21  (+1h06)  saved     seed44/banking77_lora_seed44_n0032.zip
+12-07 02:21  (+1h06)  started   training seed 44, N=64
+12-07 02:24  (+1h09)  finished  training seed 44, N=64
+12-07 02:24  (+1h09)  saved     seed44/banking77_lora_seed44_n0064.zip
+12-07 02:24  (+1h09)  started   training seed 44, N=77
+12-07 02:27  (+1h12)  finished  training seed 44, N=77
+12-07 02:27  (+1h12)  saved     seed44/banking77_lora_seed44_n0077.zip
+12-07 02:27  (+1h12)  started   training seed 44, N=154
+12-07 02:32  (+1h17)  finished  training seed 44, N=154
+12-07 02:32  (+1h17)  saved     seed44/banking77_lora_seed44_n0154.zip
+12-07 02:32  (+1h17)  started   training seed 44, N=308
+12-07 02:39  (+1h24)  finished  training seed 44, N=308
+12-07 02:39  (+1h24)  saved     seed44/banking77_lora_seed44_n0308.zip
+12-07 02:39  (+1h24)  started   training seed 44, N=616
+12-07 02:51  (+1h36)  finished  training seed 44, N=616
+12-07 02:51  (+1h36)  saved     seed44/banking77_lora_seed44_n0616.zip
+12-07 02:51  (+1h36)  started   training seed 44, N=1232
+12-07 03:13  (+1h58)  finished  training seed 44, N=1232
+12-07 03:13  (+1h58)  saved     seed44/banking77_lora_seed44_n1232.zip
+12-07 03:13  (+1h58)  started   evaluation, seed 42
+12-07 03:13  (+1h58)  finished  evaluation, seed 42
+12-07 03:13  (+1h58)  started   evaluation, seed 43
+12-07 03:21  (+2h06)  saved     seed43/banking77_eval_last_seed43_lora_only.zip
+12-07 03:26  (+2h11)  saved     seed43/banking77_eval_last_seed43_fixed154.zip
+12-07 03:34  (+2h19)  saved     seed43/banking77_eval_last_seed43_hybrid_c008.zip
+12-07 03:41  (+2h27)  saved     seed43/banking77_eval_last_seed43_hybrid_c016.zip
+12-07 03:49  (+2h34)  saved     seed43/banking77_eval_last_seed43_hybrid_c032.zip
+12-07 03:57  (+2h42)  saved     seed43/banking77_eval_last_seed43_hybrid_c064.zip
+12-07 04:05  (+2h51)  saved     seed43/banking77_eval_last_seed43_hybrid_c077.zip
+12-07 04:05  (+2h51)  finished  evaluation, seed 43
+12-07 04:05  (+2h51)  started   evaluation, seed 44
+12-07 04:13  (+2h59)  saved     seed44/banking77_eval_last_seed44_lora_only.zip
+12-07 04:19  (+3h04)  saved     seed44/banking77_eval_last_seed44_fixed154.zip
+12-07 04:26  (+3h12)  saved     seed44/banking77_eval_last_seed44_hybrid_c008.zip
+12-07 04:34  (+3h19)  saved     seed44/banking77_eval_last_seed44_hybrid_c016.zip
+12-07 04:42  (+3h27)  saved     seed44/banking77_eval_last_seed44_hybrid_c032.zip
+12-07 04:50  (+3h35)  saved     seed44/banking77_eval_last_seed44_hybrid_c064.zip
+12-07 04:58  (+3h43)  saved     seed44/banking77_eval_last_seed44_hybrid_c077.zip
+12-07 04:58  (+3h43)  finished  evaluation, seed 44
+12-07 04:58  (+3h43)  started   demonstrations in training, seed 42
+12-07 05:04  (+3h49)  saved     demo_trained/seed42/banking77_lora_demo_seed42_n0154.zip
+12-07 05:14  (+3h59)  saved     demo_trained/seed42/banking77_lora_demo_seed42_n0308.zip
+12-07 05:19  (+4h04)  saved     demo_trained/seed42/banking77_demo_eval_last_seed42_n0154.zip
+12-07 05:24  (+4h09)  saved     demo_trained/seed42/banking77_demo_eval_last_seed42_n0308.zip
+12-07 05:24  (+4h09)  finished  demonstrations in training, seed 42
+12-07 05:24  (+4h09)  started   demonstrations in training, seed 43
+12-07 05:30  (+4h15)  saved     demo_trained/seed43/banking77_lora_demo_seed43_n0154.zip
+12-07 05:39  (+4h25)  saved     demo_trained/seed43/banking77_lora_demo_seed43_n0308.zip
+12-07 05:44  (+4h30)  saved     demo_trained/seed43/banking77_demo_eval_last_seed43_n0154.zip
+12-07 05:49  (+4h35)  saved     demo_trained/seed43/banking77_demo_eval_last_seed43_n0308.zip
+12-07 05:49  (+4h35)  finished  demonstrations in training, seed 43
+12-07 05:49  (+4h35)  started   demonstrations in training, seed 44
+12-07 05:55  (+4h40)  saved     demo_trained/seed44/banking77_lora_demo_seed44_n0154.zip
+12-07 06:05  (+4h50)  saved     demo_trained/seed44/banking77_lora_demo_seed44_n0308.zip
+12-07 06:10  (+4h55)  saved     demo_trained/seed44/banking77_demo_eval_last_seed44_n0154.zip
+12-07 06:15  (+5h00)  saved     demo_trained/seed44/banking77_demo_eval_last_seed44_n0308.zip
+12-07 06:15  (+5h00)  finished  demonstrations in training, seed 44
+12-07 06:15  (+5h00)  started   matched ICL, seed 42
+12-07 06:24  (+5h09)  saved     seed42/banking77_eval_last_seed42_icl_first.zip
+12-07 06:24  (+5h09)  finished  matched ICL, seed 42
+12-07 06:24  (+5h09)  started   matched ICL, seed 43
+12-07 06:34  (+5h19)  saved     seed43/banking77_eval_last_seed43_icl_first.zip
+12-07 06:34  (+5h19)  finished  matched ICL, seed 43
+12-07 06:34  (+5h19)  started   matched ICL, seed 44
+12-07 06:43  (+5h29)  saved     seed44/banking77_eval_last_seed44_icl_first.zip
+12-07 06:43  (+5h29)  finished  matched ICL, seed 44
+12-07 06:43  (+5h29)  started   coverage control, seed 42
+12-07 06:46  (+5h32)  saved     coverage/seed42/banking77_lora_coverage_seed42_n0064.zip
+12-07 06:47  (+5h33)  saved     coverage/seed42/banking77_coverage_eval_last_seed42_n0064.zip
+12-07 06:47  (+5h33)  finished  coverage control, seed 42
+12-07 06:47  (+5h33)  started   coverage control, seed 43
+12-07 06:50  (+5h36)  saved     coverage/seed43/banking77_lora_coverage_seed43_n0064.zip
+12-07 06:51  (+5h36)  saved     coverage/seed43/banking77_coverage_eval_last_seed43_n0064.zip
+12-07 06:51  (+5h36)  finished  coverage control, seed 43
+12-07 06:51  (+5h36)  started   coverage control, seed 44
+12-07 06:54  (+5h40)  saved     coverage/seed44/banking77_lora_coverage_seed44_n0064.zip
+12-07 06:55  (+5h41)  saved     coverage/seed44/banking77_coverage_eval_last_seed44_n0064.zip
+12-07 06:55  (+5h41)  finished  coverage control, seed 44
+12-07 06:55  (+5h41)  started   dense validation, seed 42
+12-07 07:00  (+5h46)  saved     dense_validation/seed42/banking77_lora_dense_seed42_n0008.zip
+12-07 07:06  (+5h51)  saved     dense_validation/seed42/banking77_lora_dense_seed42_n0016.zip
+12-07 07:16  (+6h01)  saved     dense_validation/seed42/banking77_lora_dense_seed42_n0032.zip
+12-07 07:17  (+6h02)  saved     dense_validation/seed42/banking77_dense_eval_last_seed42_n0008.zip
+12-07 07:18  (+6h03)  saved     dense_validation/seed42/banking77_dense_eval_last_seed42_n0016.zip
+12-07 07:19  (+6h04)  saved     dense_validation/seed42/banking77_dense_eval_last_seed42_n0032.zip
+12-07 07:19  (+6h04)  finished  dense validation, seed 42
+12-07 07:19  (+6h04)  started   dense validation, seed 43
+12-07 07:24  (+6h09)  saved     dense_validation/seed43/banking77_lora_dense_seed43_n0008.zip
+12-07 07:29  (+6h14)  saved     dense_validation/seed43/banking77_lora_dense_seed43_n0016.zip
+12-07 07:40  (+6h25)  saved     dense_validation/seed43/banking77_lora_dense_seed43_n0032.zip
+12-07 07:41  (+6h26)  saved     dense_validation/seed43/banking77_dense_eval_last_seed43_n0008.zip
+12-07 07:42  (+6h27)  saved     dense_validation/seed43/banking77_dense_eval_last_seed43_n0016.zip
+12-07 07:42  (+6h28)  saved     dense_validation/seed43/banking77_dense_eval_last_seed43_n0032.zip
+12-07 07:42  (+6h28)  finished  dense validation, seed 43
+12-07 07:42  (+6h28)  started   dense validation, seed 44
+12-07 07:48  (+6h33)  saved     dense_validation/seed44/banking77_lora_dense_seed44_n0008.zip
+12-07 07:53  (+6h38)  saved     dense_validation/seed44/banking77_lora_dense_seed44_n0016.zip
+12-07 08:03  (+6h48)  saved     dense_validation/seed44/banking77_lora_dense_seed44_n0032.zip
+12-07 08:04  (+6h50)  saved     dense_validation/seed44/banking77_dense_eval_last_seed44_n0008.zip
+12-07 08:05  (+6h50)  saved     dense_validation/seed44/banking77_dense_eval_last_seed44_n0016.zip
+12-07 08:06  (+6h51)  saved     dense_validation/seed44/banking77_dense_eval_last_seed44_n0032.zip
+12-07 08:06  (+6h51)  finished  dense validation, seed 44
+12-07 08:06  (+6h51)  started   training curves, seed 42
+12-07 08:06  (+6h51)  finished  training curves, seed 42
+12-07 08:06  (+6h51)  started   training curves, seed 43
+12-07 08:06  (+6h51)  finished  training curves, seed 43
+12-07 08:06  (+6h51)  started   training curves, seed 44
+12-07 08:06  (+6h51)  finished  training curves, seed 44
+12-07 08:06  (+6h51)  started   main tables and figures
+12-07 08:06  (+6h51)  finished  main tables and figures
+12-07 08:06  (+6h51)  saved     ./banking77_results_seeds42-43-44.zip
+12-07 08:06  (+6h51)  === done, every step finished

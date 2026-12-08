@@ -16,10 +16,13 @@ __pycache__/
 .ruff_cache/
 .ipynb_checkpoints/
 
-# Hugging Face cache and regenerable data (rebuild with download_data.py / clean_data.py)
+# Hugging Face cache and regenerable data (rebuild with scripts/download_data.py and scripts/clean_data.py)
 .hf-cache/
 data/banking77/
 data/banking77_final/
+
+# Trained LoRA adapters and Colab run zips (~1.3 GB, see README "Artifacts")
+artifacts/
 
 # Model weights, checkpoints and training logs (results/ is tracked, so keep these out of it)
 *.pt
